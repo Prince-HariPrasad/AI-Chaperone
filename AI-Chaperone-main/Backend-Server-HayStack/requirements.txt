@@ -1,0 +1,9 @@
+haystack-ai==2.0.0b8
+flask
+transformers[torch]
+huggingface_hub
+sentencepiece
+accelerate
+datasets
+evaluate
+gtts
